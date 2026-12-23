@@ -89,13 +89,6 @@ I build Python-first AI/ML projects where the results can be checked: locked hol
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=satyamkr11&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
 
-### 🐍 Watch my contributions get eaten
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/satyamkr11/satyamkr11/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/satyamkr11/satyamkr11/output/github-contribution-grid-snake.svg" />
-  <img alt="Animated snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/satyamkr11/satyamkr11/output/github-contribution-grid-snake.svg" />
-</picture>
 
 </div>
 
