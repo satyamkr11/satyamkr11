@@ -1,8 +1,8 @@
 <div align="center">
 
-<img width="100%" src="assets/header.svg" alt="Satyam Kumar Singh — AI/ML Engineer, name lighting up in contribution squares" />
+<img width="100%" src="assets/header.svg" alt="SATYAM — AI/ML Engineer, name lighting up in contribution squares over an animated heatmap" />
 
-<img width="230" src="assets/pixel-photo.svg" alt="Pixel portrait of Satyam Kumar Singh" />
+<img width="230" src="assets/pixel-photo.svg" alt="Pixel portrait of Satyam" />
 
 <a href="https://github.com/satyamkr11">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=C94F6D&center=true&vCenter=true&width=650&lines=AI+%2F+ML+Engineer;Data+Scientist;Building+reproducible+machine+learning;Open+to+AI%2FML+internships" alt="Typing animation: AI/ML Engineer, Data Scientist, Building reproducible machine learning, Open to AI/ML internships" />
@@ -17,7 +17,7 @@
 
 </div>
 
----
+<img width="100%" src="assets/achievements.svg" alt="Achievements: CGPA 8.3 of 10, 60+ students mentored, four-time national champion, 12 public repos, 5 certifications" />
 
 <img width="100%" src="assets/banner-about.svg" alt="About me" />
 
