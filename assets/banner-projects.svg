@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 96" width="1200" height="96" role="img" aria-label="FEATURED PROJECTS">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#2b0a16"/><stop offset=".6" stop-color="#470f22"/><stop offset="1" stop-color="#5e1224"/>
+</linearGradient>
+<linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#ffd9e4" stop-opacity=".18"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+</linearGradient>
+<clipPath id="clip"><rect width="1200" height="96" rx="16"/></clipPath>
+</defs>
+<style>
+.sq{width:11px;height:11px;rx:3px;opacity:.15;animation:lit 2.6s ease-in-out infinite alternate}
+@keyframes lit{from{opacity:.15}to{opacity:1}}
+.t{font:700 34px 'Segoe UI',Verdana,sans-serif;letter-spacing:6px;fill:#f7e3ea}
+.s{font:500 15px 'Segoe UI',Verdana,sans-serif;letter-spacing:2.5px;fill:#d9a3b4}
+.sweep{animation:sweep 6s ease-in-out infinite}
+@keyframes sweep{0%{transform:translateX(-420px) skewX(-18deg)}60%,100%{transform:translateX(1450px) skewX(-18deg)}}
+@media (prefers-reduced-motion:reduce){.sq,.sweep{animation:none}.sq{opacity:.9}}
+</style>
+<g clip-path="url(#clip)">
+<rect width="1200" height="96" fill="url(#g)"/>
+<rect class="sq" x="26" y="66" fill="#5e1224" style="animation-delay:0.00s"/><rect class="sq" x="41" y="52" fill="#5e1224" style="animation-delay:0.07s"/><rect class="sq" x="56" y="66" fill="#5e1224" style="animation-delay:0.14s"/><rect class="sq" x="71" y="52" fill="#5e1224" style="animation-delay:0.21s"/><rect class="sq" x="86" y="66" fill="#7a1e35" style="animation-delay:0.28s"/><rect class="sq" x="101" y="52" fill="#7a1e35" style="animation-delay:0.35s"/><rect class="sq" x="116" y="66" fill="#7a1e35" style="animation-delay:0.42s"/><rect class="sq" x="131" y="52" fill="#7a1e35" style="animation-delay:0.49s"/><rect class="sq" x="146" y="66" fill="#96284a" style="animation-delay:0.56s"/><rect class="sq" x="161" y="52" fill="#96284a" style="animation-delay:0.63s"/><rect class="sq" x="176" y="66" fill="#96284a" style="animation-delay:0.70s"/><rect class="sq" x="191" y="52" fill="#96284a" style="animation-delay:0.77s"/><rect class="sq" x="206" y="66" fill="#b83a5e" style="animation-delay:0.84s"/><rect class="sq" x="221" y="52" fill="#b83a5e" style="animation-delay:0.91s"/><rect class="sq" x="236" y="66" fill="#b83a5e" style="animation-delay:0.98s"/><rect class="sq" x="251" y="52" fill="#b83a5e" style="animation-delay:1.05s"/><rect class="sq" x="266" y="66" fill="#d4547a" style="animation-delay:1.12s"/><rect class="sq" x="281" y="52" fill="#d4547a" style="animation-delay:1.19s"/><rect class="sq" x="296" y="66" fill="#d4547a" style="animation-delay:1.26s"/><rect class="sq" x="311" y="52" fill="#d4547a" style="animation-delay:1.33s"/><rect class="sq" x="326" y="66" fill="#e87a9a" style="animation-delay:1.40s"/><rect class="sq" x="341" y="52" fill="#e87a9a" style="animation-delay:1.47s"/><rect class="sq" x="356" y="66" fill="#e87a9a" style="animation-delay:1.54s"/><rect class="sq" x="371" y="52" fill="#e87a9a" style="animation-delay:1.61s"/><rect class="sq" x="386" y="66" fill="#f2a9bf" style="animation-delay:1.68s"/><rect class="sq" x="401" y="52" fill="#f2a9bf" style="animation-delay:1.75s"/><rect class="sq" x="416" y="66" fill="#f2a9bf" style="animation-delay:1.82s"/><rect class="sq" x="431" y="52" fill="#f2a9bf" style="animation-delay:1.89s"/>
+<text class="t" x="480" y="46">FEATURED PROJECTS</text>
+<text class="s" x="482" y="74">VERIFIED RESULTS · HONEST BASELINES</text>
+<rect class="sweep" x="0" y="0" width="300" height="96" fill="url(#shine)"/>
+<rect width="1200" height="96" rx="16" fill="none" stroke="#7a1e35" stroke-width="2"/>
+</g></svg>
