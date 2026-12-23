@@ -1,8 +1,10 @@
 <div align="center">
 
-# Satyam Kumar Singh
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Satyam%20Kumar%20Singh&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%2F%20ML%20Engineer%20in%20the%20making&descAlignY=58&descSize=18" alt="Animated waving header — Satyam Kumar Singh" />
 
-### AI / ML Engineer in the making — building reproducible machine learning, data products & interactive experiences
+<a href="https://github.com/satyamkr11">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2C9CDB&center=true&vCenter=true&width=650&lines=AI+%2F+ML+Engineer;Data+Scientist;Building+reproducible+machine+learning;Open+to+AI%2FML+internships" alt="Typing animation: AI/ML Engineer, Data Scientist, Building reproducible machine learning, Open to AI/ML internships" />
+</a>
 
 **B.Tech CSE (AI & ML)** · Vishveshwarya Group of Institutions (AKTU) · Class of 2028 · CGPA 8.3/10
 
@@ -86,6 +88,15 @@ I build Python-first AI/ML projects where the results can be checked: locked hol
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=satyamkr11&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
+
+### 🐍 Watch my contributions get eaten
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/satyamkr11/satyamkr11/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/satyamkr11/satyamkr11/output/github-contribution-grid-snake.svg" />
+  <img alt="Animated snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/satyamkr11/satyamkr11/output/github-contribution-grid-snake.svg" />
+</picture>
+
 </div>
 
 ---
@@ -99,3 +110,5 @@ I build Python-first AI/ML projects where the results can be checked: locked hol
 *Reproducible experiments. Honest baselines. Results you can check.*
 
 </div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer&animation=fadeIn" alt="Animated waving footer" />
