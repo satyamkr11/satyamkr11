@@ -5,7 +5,7 @@
 <img width="230" src="assets/pixel-photo.svg" alt="Pixel portrait of Satyam" />
 
 <a href="https://github.com/satyamkr11">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=C94F6D&center=true&vCenter=true&width=650&lines=AI+%2F+ML+Engineer;Data+Scientist;Building+reproducible+machine+learning;Open+to+AI%2FML+internships" alt="Typing animation: AI/ML Engineer, Data Scientist, Building reproducible machine learning, Open to AI/ML internships" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=C94F6D&center=true&vCenter=true&width=650&lines=AI+%2F+ML+Engineer;Entrepreneur+in+the+making;Building+AI+products+people+pay+for;Turning+ideas+into+products" alt="Typing animation: AI/ML Engineer, Entrepreneur in the making, Building AI products people pay for, Turning ideas into products" />
 </a>
 
 **B.Tech CSE (AI & ML)** · Vishveshwarya Group of Institutions (AKTU) · Class of 2028 · CGPA 8.3/10
@@ -24,7 +24,7 @@
 I build Python-first AI/ML projects where the results can be checked: locked holdouts, honest baselines, leakage-aware features, and READMEs that state limitations instead of hiding them.
 
 - 🎓 B.Tech in Computer Science & Engineering, specialising in **Artificial Intelligence & Machine Learning** (AKTU, graduating 2028)
-- 🔍 Focused on applied ML, data analytics, and AI automation — currently open to **AI/ML & Data Science internships** (remote, India)
+- 🔍 Focused on applied ML, data analytics, and AI automation — an **entrepreneur in the making**, building in public and turning ideas into products people can use
 - 🧮 Mathematics tutor & mentor since 2021 — 60+ Class 9–10 students
 - 🏆 Four-time national-level sports champion — 2× table tennis, 2× football
 - 🌱 Currently sharpening: model evaluation, time-series forecasting, and shipping ML demos people can actually run
@@ -98,7 +98,7 @@ I build Python-first AI/ML projects where the results can be checked: locked hol
 
 <div align="center">
 
-**Open to AI/ML & Data Science internships and interesting collaborations.**
+**Building in public — turning ideas into AI products and open to interesting collaborations.**
 
 [Portfolio](https://the-satyam-experience.vercel.app) · [LinkedIn](https://www.linkedin.com/in/satyam-kumar-singh-439225303) · [satyamkr4325@gmail.com](mailto:satyamkr4325@gmail.com)
 
