@@ -1,9 +1,11 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Satyam%20Kumar%20Singh&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%2F%20ML%20Engineer%20in%20the%20making&descAlignY=58&descSize=18" alt="Animated waving header — Satyam Kumar Singh" />
+<img width="100%" src="assets/header.svg" alt="Satyam Kumar Singh — AI/ML Engineer, name lighting up in contribution squares" />
+
+<img width="230" src="assets/pixel-photo.svg" alt="Pixel portrait of Satyam Kumar Singh" />
 
 <a href="https://github.com/satyamkr11">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2C9CDB&center=true&vCenter=true&width=650&lines=AI+%2F+ML+Engineer;Data+Scientist;Building+reproducible+machine+learning;Open+to+AI%2FML+internships" alt="Typing animation: AI/ML Engineer, Data Scientist, Building reproducible machine learning, Open to AI/ML internships" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=C94F6D&center=true&vCenter=true&width=650&lines=AI+%2F+ML+Engineer;Data+Scientist;Building+reproducible+machine+learning;Open+to+AI%2FML+internships" alt="Typing animation: AI/ML Engineer, Data Scientist, Building reproducible machine learning, Open to AI/ML internships" />
 </a>
 
 **B.Tech CSE (AI & ML)** · Vishveshwarya Group of Institutions (AKTU) · Class of 2028 · CGPA 8.3/10
@@ -17,7 +19,7 @@
 
 ---
 
-## About me
+<img width="100%" src="assets/banner-about.svg" alt="About me" />
 
 I build Python-first AI/ML projects where the results can be checked: locked holdouts, honest baselines, leakage-aware features, and READMEs that state limitations instead of hiding them.
 
@@ -27,7 +29,7 @@ I build Python-first AI/ML projects where the results can be checked: locked hol
 - 🏆 Four-time national-level sports champion — 2× table tennis, 2× football
 - 🌱 Currently sharpening: model evaluation, time-series forecasting, and shipping ML demos people can actually run
 
-## Featured projects
+<img width="100%" src="assets/banner-projects.svg" alt="Featured projects" />
 
 | Project | What it does | Verified result |
 |---|---|---|
@@ -40,7 +42,7 @@ I build Python-first AI/ML projects where the results can be checked: locked hol
 
 **More work:** [Retail data cleaning & visualisation](https://github.com/satyamkr11/thiranex-task-2-data-cleaning-visualization) · [Roller coaster EDA](https://github.com/satyamkr11/Thiranex_Task_3_EDA_Roller_Coaster) · [AWS EC2 portfolio deployment](https://github.com/satyamkr11/aws-portfolio-website) · [AI/ML engineer portfolio site](https://github.com/satyamkr11/Satyam-Kumar-Singh-AI-Engineer)
 
-## Tech stack
+<img width="100%" src="assets/banner-stack.svg" alt="Tech stack" />
 
 **Languages & core**
 
@@ -71,7 +73,7 @@ I build Python-first AI/ML projects where the results can be checked: locked hol
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
-## Certifications
+<img width="100%" src="assets/banner-certs.svg" alt="Certifications" />
 
 - **Oracle** — Generative AI Professional
 - **IIT Madras / NPTEL** — Python for Data Science (Elite)
@@ -79,14 +81,14 @@ I build Python-first AI/ML projects where the results can be checked: locked hol
 - **Tata (Forage)** — GenAI-Powered Data Analytics job simulation
 - **Deloitte (Forage)** — Data Analytics job simulation
 
-## GitHub activity
+<img width="100%" src="assets/banner-activity.svg" alt="GitHub activity" />
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=satyamkr11&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Satyam's GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=satyamkr11&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=satyamkr11&show_icons=true&hide_border=true&include_all_commits=true&bg_color=2b0a16&title_color=f2a9bf&icon_color=c94f6d&text_color=f7e3ea" alt="Satyam's GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=satyamkr11&layout=compact&hide_border=true&bg_color=2b0a16&title_color=f2a9bf&text_color=f7e3ea" alt="Most used languages" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=satyamkr11&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=satyamkr11&hide_border=true&background=2b0a16&ring=c94f6d&fire=e87a9a&currStreakLabel=f2a9bf&sideLabels=f7e3ea&currStreakNum=ffffff&sideNums=f7e3ea&dates=c98a9b" alt="GitHub streak" />
 
 
 
@@ -104,4 +106,4 @@ I build Python-first AI/ML projects where the results can be checked: locked hol
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer&animation=fadeIn" alt="Animated waving footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:5e1224,50:470f22,100:2b0a16&height=120&section=footer&animation=fadeIn" alt="Animated waving footer" />
