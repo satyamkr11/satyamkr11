@@ -10,7 +10,7 @@
 
 **B.Tech CSE (AI & ML)** · Vishveshwarya Group of Institutions (AKTU) · Class of 2028 · CGPA 8.3/10
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-the--satyam--experience-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://the-satyam-experience.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-satyamkumarsingh-800020?style=for-the-badge&logo=vercel&logoColor=white)](https://satyamkumarsingh.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/satyam-kumar-singh-439225303)
 [![Email](https://img.shields.io/badge/Email-satyamkr4325%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:satyamkr4325@gmail.com)
 [![GitHub followers](https://img.shields.io/github/followers/satyamkr11?style=for-the-badge&logo=github&label=Followers)](https://github.com/satyamkr11?tab=followers)
@@ -100,7 +100,7 @@ I build Python-first AI/ML projects where the results can be checked: locked hol
 
 **Building in public — turning ideas into AI products and open to interesting collaborations.**
 
-[Portfolio](https://the-satyam-experience.vercel.app) · [LinkedIn](https://www.linkedin.com/in/satyam-kumar-singh-439225303) · [satyamkr4325@gmail.com](mailto:satyamkr4325@gmail.com)
+[Portfolio](https://satyamkumarsingh.vercel.app) · [LinkedIn](https://www.linkedin.com/in/satyam-kumar-singh-439225303) · [satyamkr4325@gmail.com](mailto:satyamkr4325@gmail.com)
 
 *Reproducible experiments. Honest baselines. Results you can check.*
 
